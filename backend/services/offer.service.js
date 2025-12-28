@@ -1,0 +1,3 @@
+exports.getActiveOffers = async () => {
+  return [];
+};
